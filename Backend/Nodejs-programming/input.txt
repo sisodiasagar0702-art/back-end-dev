@@ -1,0 +1,3 @@
+This is a sample text file.
+It contains several words.
+We will count them using Node.js.
