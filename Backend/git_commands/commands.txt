@@ -1,0 +1,54 @@
+# Basic Linux Commands
+
+ls - List directory contents
+cd - Change the current directory
+pwd - Print the current working directory
+mkdir - Create a new directory
+rm - Remove files or directories
+cp - Copy files or directories
+mv - Move or rename files or directories
+cat - Display file contents
+grep - Search for patterns in files
+chmod - Change file permissions
+chown - Change file owner and group
+ps - Display information about running processes
+kill - Terminate processes
+top - Display system processes and resource usage
+df - Display disk space usage
+du - Estimate file and directory space usage
+tar - Archive files
+wget - Download files from the web
+ssh - Connect to a remote server securely
+scp - Securely copy files between hosts
+find - Search for files in a directory hierarchy
+which - Locate a command
+man - Display manual pages for commands
+echo - Display a line of text
+history - Display command history
+alias - Create aliases for commands
+export - Set environment variables
+source - Execute commands from a file in the current shell
+sudo - Execute a command as another user (typically superuser)
+apt - Package management (Debian/Ubuntu)
+yum - Package management (Red Hat/CentOS)
+
+# Basic Git Commands
+
+git init - Initialize a new Git repository
+git clone <url> - Clone a repository into a new directory
+git add <file> - Add file contents to the staging area
+git commit -m "message" - Record changes to the repository
+git status - Show the working tree status
+git log - Show commit logs
+git diff - Show changes between commits, commit and working tree, etc.
+git branch - List, create, or delete branches
+git checkout <branch> - Switch branches or restore working tree files
+git merge <branch> - Merge a branch into the current branch
+git pull - Fetch from and integrate with another repository or a local branch
+git push - Update remote refs along with associated objects
+git remote - Manage set of tracked repositories
+git stash - Stash the changes in a dirty working directory away
+git reset - Reset current HEAD to the specified state
+git revert - Revert some existing commits
+git tag - Create, list, delete or verify a tag object signed with GPG
+git fetch - Download objects and refs from another repository
