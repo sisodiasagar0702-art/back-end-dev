@@ -1,0 +1,3 @@
+This is a sample text file for the word count exercise.
+It contains several words, newlines, and punctuation.
+Use it to verify the word counting program.

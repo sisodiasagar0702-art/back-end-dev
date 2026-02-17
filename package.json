@@ -1,0 +1,26 @@
+{
+  "name": "back-end-dev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "12_February.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sisodiasagar0702-art/back-end-dev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sisodiasagar0702-art/back-end-dev/issues"
+  },
+  "homepage": "https://github.com/sisodiasagar0702-art/back-end-dev#readme",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
